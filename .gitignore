@@ -1,0 +1,26 @@
+/archive/
+/runtime-logs/
+**/archive/temp/
+**/archive/runtime-data/
+*.rdb
+
+# frontend
+/work/candidate-portal/node_modules/
+/work/candidate-portal/dist/
+/work/candidate-portal/.vite/
+/work/candidate-portal/*.log
+/work/candidate-portal/logs/
+/work/candidate-portal/.env.local
+/work/candidate-portal/.env.production
+
+# backend
+/work/personal-cloude-master/personal-cloude-master/target/
+/work/personal-cloude-master/personal-cloude-master/*.log
+/work/personal-cloude-master/personal-cloude-master/logs/
+/work/personal-cloude-master/personal-cloude-master/uploads/
+/work/personal-cloude-master/personal-cloude-master/tessdata/
+/work/personal-cloude-master/personal-cloude-master/.env.local
+/work/personal-cloude-master/personal-cloude-master/.env.production
+
+# common
+*.log
